@@ -6,12 +6,20 @@
     "precio": 8000,
     "subtipos": [
       {
-        "nombre": "6 unidades",
-        "precio": 8000
+        "nombre": "8 glaseadas unidades",
+        "precio": 10000
       },
       {
-        "nombre": "12 unidades",
-        "precio": 12000
+        "nombre": "16 glaseadas unidades",
+        "precio": 20000
+      },
+      {
+        "nombre": "8 con baño de chocolate blanco unidades",
+        "precio": 14000
+      },
+      {
+        "nombre": "16 con baño de chocolate blanco unidades",
+        "precio": 28000
       }
     ],
     "terminaciones": [],

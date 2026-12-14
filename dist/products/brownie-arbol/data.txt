@@ -2,9 +2,7 @@ nombre: Arboles Navideños de Brownie
 descripcion: Brownies bien chocolatosos en forma de arbolitos navideños
 precio: 8000
 subtipos:
-6 unidades | 10000
-16 unidades | 20000
-terminaciones:
-con baño de chocolate blanco
-6 unidades | 14000
-16 unidades | 28000
+8 glaseadas unidades | 10000
+16 glaseadas unidades | 20000
+8 con baño de chocolate blanco unidades | 14000
+16 con baño de chocolate blanco unidades | 28000

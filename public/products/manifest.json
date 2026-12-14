@@ -6,24 +6,23 @@
     "precio": 8000,
     "subtipos": [
       {
-        "nombre": "8 unidades",
+        "nombre": "8 glaseadas unidades",
         "precio": 10000
       },
       {
-        "nombre": "16 unidades",
+        "nombre": "16 glaseadas unidades",
         "precio": 20000
-      }
-    ],
-    "terminaciones": [
+      },
       {
-        "nombre": "6 unidades",
+        "nombre": "8 con baño de chocolate blanco unidades",
         "precio": 14000
       },
       {
-        "nombre": "16 unidades",
+        "nombre": "16 con baño de chocolate blanco unidades",
         "precio": 28000
       }
     ],
+    "terminaciones": [],
     "imagenes": [
       "/products/brownie-arbol/1.jpg",
       "/products/brownie-arbol/2.jpg",
