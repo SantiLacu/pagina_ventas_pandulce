@@ -70,8 +70,6 @@ export function renderCheckoutModal(container) {
                    class="w-full px-4 py-3 rounded-xl border border-navidad-oscuro/20 focus:border-navidad-rojo focus:ring-2 focus:ring-navidad-rojo/20 outline-none transition-all">
               <option value="">Seleccioná una opción</option>
               <option value="Efectivo">Efectivo</option>
-              <option value="Transferencia">Transferencia bancaria</option>
-              <option value="Tarjeta">Tarjeta de crédito/débito</option>
               <option value="Mercado Pago">Mercado Pago</option>
             </select>
             <p class="error-message mt-1 text-sm text-navidad-rojo hidden" id="error-formaPago">Seleccioná una forma de pago</p>
