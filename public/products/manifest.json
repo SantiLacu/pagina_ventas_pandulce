@@ -6,15 +6,24 @@
     "precio": 8000,
     "subtipos": [
       {
-        "nombre": "6 unidades",
-        "precio": 8000
+        "nombre": "8 unidades",
+        "precio": 10000
       },
       {
-        "nombre": "12 unidades",
-        "precio": 12000
+        "nombre": "16 unidades",
+        "precio": 20000
       }
     ],
-    "terminaciones": [],
+    "terminaciones": [
+      {
+        "nombre": "6 unidades",
+        "precio": 14000
+      },
+      {
+        "nombre": "16 unidades",
+        "precio": 28000
+      }
+    ],
     "imagenes": [
       "/products/brownie-arbol/1.jpg",
       "/products/brownie-arbol/2.jpg",
