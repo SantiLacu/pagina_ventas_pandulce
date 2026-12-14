@@ -10,6 +10,9 @@ export function buildWhatsAppMessage(formData) {
   mensaje += ` *Cliente:* ${formData.nombre}\n`
   mensaje += ` *Teléfono:* ${formData.telefono}\n`
   if (formData.direccion) mensaje += ` *Dirección:* ${formData.direccion}\n`
+  if (formData.fechaEntrega) mensaje += ` *Cuándo lo necesita:* ${formData.fechaEntrega}\n`
+  if (formData.fechaEspecifica) mensaje += ` *Fecha de entrega:* ${formData.fechaEspecifica}\n`
+  if (formData.formaPago) mensaje += ` *Forma de pago:* ${formData.formaPago}\n`
   if (formData.comentarios) mensaje += `*Comentarios:* ${formData.comentarios}\n`
   mensaje += `\n *Detalle del pedido:*\n`
 

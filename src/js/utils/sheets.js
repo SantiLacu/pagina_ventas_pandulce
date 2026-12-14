@@ -18,6 +18,9 @@ export async function sendToSheets(formData) {
       telefono: formData.telefono,
       direccion: formData.direccion || '',
       comentarios: formData.comentarios || '',
+      fechaEntrega: formData.fechaEntrega || '',
+      fechaEspecifica: formData.fechaEspecifica || '',
+      formaPago: formData.formaPago || '',
     },
     items: cart.map((item) => ({
       nombre: item.nombre,

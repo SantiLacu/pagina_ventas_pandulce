@@ -41,10 +41,40 @@ export function renderCheckoutModal(container) {
           </div>
 
           <div>
+            <label for="fechaEntrega" class="block text-sm font-medium text-navidad-oscuro mb-1">¿Cuándo lo necesitás? *</label>
+            <select id="fechaEntrega" name="fechaEntrega" required
+                   class="w-full px-4 py-3 rounded-xl border border-navidad-oscuro/20 focus:border-navidad-rojo focus:ring-2 focus:ring-navidad-rojo/20 outline-none transition-all">
+              <option value="">Seleccioná una opción</option>
+              <option value="lo antes posible">Lo antes posible</option>
+              <option value="para las fiestas">Para las fiestas</option>
+            </select>
+            <p class="error-message mt-1 text-sm text-navidad-rojo hidden" id="error-fechaEntrega">Seleccioná una opción</p>
+          </div>
+
+          <div>
+            <label for="fechaEspecifica" class="block text-sm font-medium text-navidad-oscuro mb-1">Fecha de entrega deseada</label>
+            <input type="date" id="fechaEspecifica" name="fechaEspecifica"
+                   class="w-full px-4 py-3 rounded-xl border border-navidad-oscuro/20 focus:border-navidad-rojo focus:ring-2 focus:ring-navidad-rojo/20 outline-none transition-all" />
+          </div>
+
+          <div>
             <label for="direccion" class="block text-sm font-medium text-navidad-oscuro mb-1">Dirección de entrega</label>
             <textarea id="direccion" name="direccion" rows="2" autocomplete="street-address"
                       class="w-full px-4 py-3 rounded-xl border border-navidad-oscuro/20 focus:border-navidad-rojo focus:ring-2 focus:ring-navidad-rojo/20 outline-none transition-all resize-none"
                       placeholder="Calle, número, piso, depto, localidad"></textarea>
+          </div>
+
+          <div>
+            <label for="formaPago" class="block text-sm font-medium text-navidad-oscuro mb-1">Forma de pago *</label>
+            <select id="formaPago" name="formaPago" required
+                   class="w-full px-4 py-3 rounded-xl border border-navidad-oscuro/20 focus:border-navidad-rojo focus:ring-2 focus:ring-navidad-rojo/20 outline-none transition-all">
+              <option value="">Seleccioná una opción</option>
+              <option value="Efectivo">Efectivo</option>
+              <option value="Transferencia">Transferencia bancaria</option>
+              <option value="Tarjeta">Tarjeta de crédito/débito</option>
+              <option value="Mercado Pago">Mercado Pago</option>
+            </select>
+            <p class="error-message mt-1 text-sm text-navidad-rojo hidden" id="error-formaPago">Seleccioná una forma de pago</p>
           </div>
 
           <div>
@@ -166,6 +196,16 @@ export function renderCheckoutModal(container) {
     const phoneRegex = /^[\+]?[(]?[0-9]{1,3}[)]?[-\s\.]?[(]?[0-9]{1,3}[)]?[-\s\.]?[0-9]{4,6}$/
     if (!data.telefono.trim() || !phoneRegex.test(data.telefono.replace(/\s/g, ''))) {
       showError('telefono', 'Ingresá un teléfono válido (ej: +54 9 11 1234-5678)')
+      valid = false
+    }
+
+    if (!data.fechaEntrega) {
+      showError('fechaEntrega', 'Seleccioná una opción')
+      valid = false
+    }
+
+    if (!data.formaPago) {
+      showError('formaPago', 'Seleccioná una forma de pago')
       valid = false
     }
 
